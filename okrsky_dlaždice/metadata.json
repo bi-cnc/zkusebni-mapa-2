@@ -1,0 +1,15 @@
+{
+    "name": "features",
+    "description": "features",
+    "version": "2",
+    "minzoom": "10",
+    "maxzoom": "14",
+    "center": "14.425049,50.071243,14",
+    "bounds": "14.425000,50.071000,14.446000,50.085000",
+    "antimeridian_adjusted_bounds": "14.425000,50.071000,14.446000,50.085000",
+    "type": "overlay",
+    "format": "pbf",
+    "generator": "tippecanoe v2.79.0",
+    "generator_options": "tippecanoe -o okrsky.mbtiles -Z10 -z14 '--name=features' okrsky_ukazka.geojson --force",
+    "json": "{\"vector_layers\":[{\"id\":\"okrsky_ukazka\",\"description\":\"\",\"minzoom\":10,\"maxzoom\":14,\"fields\":{\"barva\":\"String\",\"id\":\"String\",\"nazev\":\"String\"}}],\"tilestats\":{\"layerCount\":1,\"layers\":[{\"layer\":\"okrsky_ukazka\",\"count\":3,\"geometry\":\"Polygon\",\"attributeCount\":3,\"attributes\":[{\"attribute\":\"barva\",\"count\":3,\"type\":\"string\",\"values\":[\"modr\u00e1\",\"zelen\u00e1\",\"\u010derven\u00e1\"]},{\"attribute\":\"id\",\"count\":3,\"type\":\"string\",\"values\":[\"1\",\"2\",\"3\"]},{\"attribute\":\"nazev\",\"count\":3,\"type\":\"string\",\"values\":[\"Ji\u017en\u00ed okrsek\",\"Severn\u00ed okrsek\",\"V\u00fdchodn\u00ed okrsek\"]}]}]}}"
+}
